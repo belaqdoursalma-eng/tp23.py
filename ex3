@@ -1,6 +1,0 @@
-ch=input("entrer une chaine:")
-nouvelle=" "
-for c in ch:
-    if c not in nouvelle:
-        nouvelle=nouvelle+c
-print(nouvelle)
